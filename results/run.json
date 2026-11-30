@@ -1,0 +1,36 @@
+{
+  "dataset_url": "https://zenodo.org/records/10519652/files/pneumoniamnist.npz",
+  "dataset_sha256": "e1792d3f03751cb101e99f19a63b3c1941436c988665f47853417b05be250cd8",
+  "seed": 42,
+  "class_counts": {
+    "train": [
+      1214,
+      3494
+    ],
+    "val": [
+      135,
+      389
+    ],
+    "test": [
+      234,
+      390
+    ]
+  },
+  "exact_cross_split_image_matches": {
+    "train/val": 8,
+    "train/test": 0,
+    "val/test": 0
+  },
+  "validation_size_after_deduplication": 516,
+  "validation_selected_model": "Compact CNN",
+  "package_versions": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "scikit-learn": "1.8.0",
+    "scikit-image": "0.26.0",
+    "matplotlib": "3.10.8",
+    "threadpoolctl": "3.6.0",
+    "torch": "2.15.0+cpu"
+  }
+}
